@@ -52,7 +52,7 @@
    "type": "image",
    "label": "Background photo",
    "section": "Homepage hero",
-   "default": "img/hero-bg.jpg",
+   "default": "img/gw-bathroom-plumber.jpg",
    "alt": ""
   },
   {
@@ -313,8 +313,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Switch to renewable energy & claim up to £7,500 in government grants",
-   "default": "img/ashp.jpg",
-   "alt": "Air source heat pump installation"
+   "default": "img/gw-heat-pump-engineer.jpg",
+   "alt": "GasWorld engineer installing an air source heat pump"
   },
   {
    "key": "index-31",
@@ -322,8 +322,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Switch to renewable energy & claim up to £7,500 in government grants",
-   "default": "img/engineer-customer.jpg",
-   "alt": "GasWorld team of engineers"
+   "default": "img/gw-site-managers.jpg",
+   "alt": "GasWorld site managers on a new build development"
   },
   {
    "key": "index-32",
@@ -1114,8 +1114,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Heating & plumbing at every scale",
-   "default": "img/domestic-heating.jpg",
-   "alt": "Modern boiler installation in a home"
+   "default": "img/gw-boiler-engineer.jpg",
+   "alt": "GasWorld engineer servicing a boiler"
   },
   {
    "key": "services-5",
@@ -1177,8 +1177,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Domestic Heating & Plumbing",
-   "default": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80",
-   "alt": "Commercial mechanical installation on new build development"
+   "default": "img/gw-site-managers.jpg",
+   "alt": "GasWorld site managers on a new build development"
   },
   {
    "key": "services-12",
@@ -1240,8 +1240,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Commercial & New Build",
-   "default": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80",
-   "alt": "Social housing development"
+   "default": "img/gw-engineer-scaffold.jpg",
+   "alt": "GasWorld engineer working on a home"
   },
   {
    "key": "services-19",
@@ -1483,8 +1483,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Cut your heating bills with a heat pump",
-   "default": "img/ashp.jpg",
-   "alt": "Air source heat pump unit on exterior wall"
+   "default": "img/gw-heat-pump-engineer.jpg",
+   "alt": "GasWorld engineer installing an air source heat pump"
   },
   {
    "key": "renewables-5",
@@ -1555,8 +1555,8 @@
    "type": "image",
    "label": "Photo",
    "section": "Up to £7,500 off your installation",
-   "default": "img/ashp.jpg",
-   "alt": "Heat pump engineer during installation"
+   "default": "img/heat-pump-install.jpg",
+   "alt": "Air source heat pump installed at a new build home"
   },
   {
    "key": "renewables-13",
@@ -2567,7 +2567,16 @@
    "multiline": true
   },
   {
-   "key": "careers-20",
+   "key": "careers-16",
+   "page": "careers",
+   "type": "text",
+   "label": "Heading",
+   "section": "Roles we're looking for",
+   "default": "We're always keen to hear from",
+   "multiline": false
+  },
+  {
+   "key": "careers-17",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2576,7 +2585,7 @@
    "multiline": false
   },
   {
-   "key": "careers-21",
+   "key": "careers-18",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2585,7 +2594,7 @@
    "multiline": true
   },
   {
-   "key": "careers-22",
+   "key": "careers-19",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2594,7 +2603,7 @@
    "multiline": false
   },
   {
-   "key": "careers-23",
+   "key": "careers-20",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2603,7 +2612,7 @@
    "multiline": true
   },
   {
-   "key": "careers-24",
+   "key": "careers-21",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2612,7 +2621,7 @@
    "multiline": false
   },
   {
-   "key": "careers-25",
+   "key": "careers-22",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2621,7 +2630,7 @@
    "multiline": true
   },
   {
-   "key": "careers-26",
+   "key": "careers-23",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2630,7 +2639,7 @@
    "multiline": false
   },
   {
-   "key": "careers-27",
+   "key": "careers-24",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2639,7 +2648,7 @@
    "multiline": true
   },
   {
-   "key": "careers-28",
+   "key": "careers-25",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2648,7 +2657,7 @@
    "multiline": false
   },
   {
-   "key": "careers-29",
+   "key": "careers-26",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2657,7 +2666,7 @@
    "multiline": true
   },
   {
-   "key": "careers-30",
+   "key": "careers-27",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2666,7 +2675,7 @@
    "multiline": false
   },
   {
-   "key": "careers-31",
+   "key": "careers-28",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2675,7 +2684,7 @@
    "multiline": true
   },
   {
-   "key": "careers-32",
+   "key": "careers-29",
    "page": "careers",
    "type": "text",
    "label": "Small label",
@@ -2684,7 +2693,7 @@
    "multiline": true
   },
   {
-   "key": "careers-33",
+   "key": "careers-30",
    "page": "careers",
    "type": "text",
    "label": "Heading",
@@ -2693,7 +2702,7 @@
    "multiline": false
   },
   {
-   "key": "careers-34",
+   "key": "careers-31",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2702,7 +2711,7 @@
    "multiline": true
   },
   {
-   "key": "careers-35",
+   "key": "careers-32",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2711,7 +2720,7 @@
    "multiline": false
   },
   {
-   "key": "careers-36",
+   "key": "careers-33",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2720,7 +2729,7 @@
    "multiline": false
   },
   {
-   "key": "careers-37",
+   "key": "careers-34",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2729,7 +2738,7 @@
    "multiline": true
   },
   {
-   "key": "careers-38",
+   "key": "careers-35",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2738,7 +2747,7 @@
    "multiline": false
   },
   {
-   "key": "careers-39",
+   "key": "careers-36",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2747,7 +2756,7 @@
    "multiline": false
   },
   {
-   "key": "careers-40",
+   "key": "careers-37",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2756,7 +2765,7 @@
    "multiline": true
   },
   {
-   "key": "careers-41",
+   "key": "careers-38",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2765,7 +2774,7 @@
    "multiline": false
   },
   {
-   "key": "careers-42",
+   "key": "careers-39",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2774,7 +2783,7 @@
    "multiline": false
   },
   {
-   "key": "careers-43",
+   "key": "careers-40",
    "page": "careers",
    "type": "text",
    "label": "Small label",
@@ -2783,7 +2792,7 @@
    "multiline": true
   },
   {
-   "key": "careers-44",
+   "key": "careers-41",
    "page": "careers",
    "type": "text",
    "label": "Heading",
@@ -2792,7 +2801,7 @@
    "multiline": false
   },
   {
-   "key": "careers-45",
+   "key": "careers-42",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2806,7 +2815,7 @@
    "type": "text",
    "label": "Small label",
    "section": "Heat-Cover plans",
-   "default": "Heat-Cover plans",
+   "default": "Heat-Cover boiler & heating cover plans",
    "multiline": true
   },
   {
@@ -2814,8 +2823,8 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Main heading",
-   "section": "Peace of mind for your boiler & heating",
-   "default": "Peace of mind for your boiler & heating",
+   "section": "Protect your boiler, heating & plumbing with complete peace ",
+   "default": "Protect your boiler, heating & plumbing with complete peace of mind",
    "multiline": false
   },
   {
@@ -2823,8 +2832,8 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Intro text",
-   "section": "Peace of mind for your boiler & heating",
-   "default": "A 12-month service, maintenance and repair plan for your boiler, central heating and plumbing, with simple monthly payments from £7.50.",
+   "section": "Protect your boiler, heating & plumbing with complete peace of mind",
+   "default": "Unexpected boiler breakdowns and heating problems can be expensive, disruptive and stressful, especially during colder months. Heat-Cover from GasWorld keeps your home running smoothly with professional servicing, ongoing maintenance and rapid repairs when you need them most.",
    "multiline": true
   },
   {
@@ -2832,7 +2841,7 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Button / link text",
-   "section": "Peace of mind for your boiler & heating",
+   "section": "Protect your boiler, heating & plumbing with complete peace of mind",
    "default": "Compare plans",
    "multiline": false
   },
@@ -2841,7 +2850,7 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Button / link text",
-   "section": "Peace of mind for your boiler & heating",
+   "section": "Protect your boiler, heating & plumbing with complete peace of mind",
    "default": "Call 0117 972 5340",
    "multiline": false
   },
@@ -2850,7 +2859,7 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Small label",
-   "section": "Peace of mind for your boiler & heating",
+   "section": "Protect your boiler, heating & plumbing with complete peace of mind",
    "default": "What is Heat-Cover?",
    "multiline": true
   },
@@ -2859,8 +2868,8 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Heading",
-   "section": "Protection against the unexpected",
-   "default": "Protection against the unexpected",
+   "section": "A service, maintenance & repair plan for your home",
+   "default": "A service, maintenance & repair plan for your home",
    "multiline": false
   },
   {
@@ -2868,26 +2877,26 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Paragraph",
-   "section": "Protection against the unexpected",
-   "default": "Heat-Cover is designed for householders who want protection against problems that could occur with their boiler, central heating system or plumbing, all looked after by our own Gas Safe registered engineers.",
+   "section": "A service, maintenance & repair plan for your home",
+   "default": "Heat-Cover is a service, maintenance and repair plan for your boiler, central heating system and plumbing. Whether you want annual boiler servicing, protection against unexpected repair costs, or complete heating and plumbing cover, our flexible plans help you stay protected all year round.",
    "multiline": true
   },
   {
    "key": "heat-cover-9",
    "page": "heat-cover",
    "type": "text",
-   "label": "Heading",
-   "section": "Protection against the unexpected",
-   "default": "How it works",
-   "multiline": false
+   "label": "Paragraph",
+   "section": "A service, maintenance & repair plan for your home",
+   "default": "Serving homeowners across Bristol and the South West since 1981, GasWorld combines experienced Gas Safe engineers with trusted local customer service. With a Heat-Cover plan in place, you'll have access to our engineers and priority support when you need assistance most.",
+   "multiline": true
   },
   {
    "key": "heat-cover-10",
    "page": "heat-cover",
    "type": "text",
    "label": "Heading",
-   "section": "Protection against the unexpected",
-   "default": "Who is eligible?",
+   "section": "A service, maintenance & repair plan for your home",
+   "default": "Our plans are designed to:",
    "multiline": false
   },
   {
@@ -2895,8 +2904,8 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Small label",
-   "section": "Protection against the unexpected",
-   "default": "Plan options",
+   "section": "A service, maintenance & repair plan for your home",
+   "default": "What's included?",
    "multiline": true
   },
   {
@@ -2904,8 +2913,8 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Heading",
-   "section": "Choose the right level of cover",
-   "default": "Choose the right level of cover",
+   "section": "Cover that suits your home",
+   "default": "Cover that suits your home",
    "multiline": false
   },
   {
@@ -2913,45 +2922,279 @@
    "page": "heat-cover",
    "type": "text",
    "label": "Paragraph",
-   "section": "Choose the right level of cover",
-   "default": "All prices are monthly and include VAT.",
+   "section": "Cover that suits your home",
+   "default": "Depending on the level of cover you choose, your Heat-Cover plan may include the following. Our team will help you choose the right level of protection for your home, heating system and budget.",
    "multiline": true
   },
   {
    "key": "heat-cover-14",
    "page": "heat-cover",
    "type": "text",
-   "label": "Paragraph",
-   "section": "Choose the right level of cover",
-   "default": "*Suitable for boilers under warranty.\n**Subject to call out charge if not covered by Heat-Cover plan.",
-   "multiline": true
+   "label": "Heading",
+   "section": "Cover that suits your home",
+   "default": "Your plan can include",
+   "multiline": false
   },
   {
    "key": "heat-cover-15",
    "page": "heat-cover",
    "type": "text",
-   "label": "Paragraph",
-   "section": "Choose the right level of cover",
-   "default": "Heat Pump Service plans are also available on request but are priced according to the products installed.",
-   "multiline": true
+   "label": "Heading",
+   "section": "Cover that suits your home",
+   "default": "How it works",
+   "multiline": false
   },
   {
    "key": "heat-cover-16",
    "page": "heat-cover",
    "type": "text",
-   "label": "Button / link text",
-   "section": "Choose the right level of cover",
-   "default": "Ask about Heat-Cover",
+   "label": "Heading",
+   "section": "Cover that suits your home",
+   "default": "Who is eligible?",
    "multiline": false
   },
   {
    "key": "heat-cover-17",
    "page": "heat-cover",
    "type": "text",
+   "label": "Small label",
+   "section": "Cover that suits your home",
+   "default": "Choose the right Heat-Cover plan",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-18",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Plan options",
+   "default": "Plan options",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-19",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Plan options",
+   "default": "We offer a range of Heat-Cover options to suit different homes and heating systems. All prices are monthly and include VAT. If you're unsure which plan is right for you, our team will be happy to help.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-20",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Plan options",
+   "default": "*Suitable for boilers under warranty.\n**Subject to call out charge if not covered by Heat-Cover plan.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-21",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Plan options",
+   "default": "Heat Pump Service plans are also available on request but are priced according to the products installed.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-22",
+   "page": "heat-cover",
+   "type": "text",
    "label": "Button / link text",
-   "section": "Choose the right level of cover",
+   "section": "Plan options",
+   "default": "Ask about Heat-Cover",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-23",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Plan options",
    "default": "Read the terms & conditions (PDF)",
    "multiline": false
+  },
+  {
+   "key": "heat-cover-24",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Plan options",
+   "default": "Why choose GasWorld?",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-25",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Trusted heating specialists since 1981",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-26",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Trusted since 1981",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-27",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Trusted heating specialists since 1981",
+   "default": "GasWorld has built an outstanding reputation across Bristol and the South West for reliable heating, plumbing and renewable energy services. With over 50,000 boiler installations completed, we understand how important dependable heating is to your home.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-28",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Experienced Gas Safe engineers",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-29",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Trusted heating specialists since 1981",
+   "default": "All work is carried out by fully qualified Gas Safe registered engineers, trained to the highest standards. Our engineers are professional, respectful and committed to quality workmanship on every visit.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-30",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Fast, reliable support",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-31",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Heating problems rarely happen at a convenient time. Heat-Cover gives you access to responsive support and experienced engineers who can quickly diagnose and resolve issues.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-32",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Local service you can rely on",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-33",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Trusted heating specialists since 1981",
+   "default": "As a long-established local company, we pride ourselves on honest advice, dependable workmanship and excellent customer care.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-34",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Trusted heating specialists since 1981",
+   "default": "Why regular boiler maintenance matters",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-35",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Prevention is better, and cheaper, than emergency repairs",
+   "default": "Prevention is better, and cheaper, than emergency repairs",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-36",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Prevention is better, and cheaper, than emergency repairs",
+   "default": "Regular servicing helps your heating system operate safely and efficiently while reducing the risk of unexpected breakdowns. Customers regularly praise our engineers for their professionalism, reliability and quality of service, with many highlighting the value and reassurance Heat-Cover provides.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-37",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Prevention is better, and cheaper, than emergency repairs",
+   "default": "A professionally maintained boiler can:",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-38",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Prevention is better, and cheaper, than emergency repairs",
+   "default": "Get started",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-39",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Arrange your Heat-Cover survey",
+   "default": "Arrange your Heat-Cover survey",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-40",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Arrange your Heat-Cover survey",
+   "default": "Send us a message",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-41",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Arrange your Heat-Cover survey",
+   "default": "Call 0117 972 5340",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-42",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Arrange your Heat-Cover survey",
+   "default": "Areas we cover",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-43",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Arrange your Heat-Cover survey",
+   "default": "We provide Heat-Cover services across:",
+   "multiline": true
   },
   {
    "key": "contact-1",

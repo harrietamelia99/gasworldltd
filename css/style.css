@@ -941,7 +941,7 @@ main > section,
 .hero-home-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../img/hero-bg.jpg');
+  background-image: url('../img/gw-bathroom-plumber.jpg');
   background-size: cover;
   background-position: center center;
   z-index: 0;
@@ -3984,3 +3984,7 @@ main > section.photo-band {
 .hc-info-card h3 { font-size: 1.1rem; margin: 0 0 0.75rem; color: var(--navy); }
 .hc-heatpump-note { background: var(--mint); color: var(--navy); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; font-weight: 600; margin-top: 1.5rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.hc-info-card--tint { background: var(--off-white); }
+.bg-off-white .hc-info-card--tint { background: #fff; }
+.hc-info--4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.hc-info-card p:last-child { margin-bottom: 0; }

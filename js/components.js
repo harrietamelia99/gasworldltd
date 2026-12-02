@@ -45,6 +45,7 @@ const icons = {
     <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
   </svg>`,
 
+  shield: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>`,
   wrench: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
   </svg>`,
@@ -90,6 +91,7 @@ function buildNav(activePage = '') {
       { label: 'Domestic Heating & Plumbing', href: 'services.html#domestic', icon: 'wrench' },
       { label: 'Commercial & New Build', href: 'services.html#commercial', icon: 'building' },
       { label: 'Social Housing', href: 'services.html#social', icon: 'people' },
+      { label: 'Heat-Cover Plans', href: 'heat-cover.html', icon: 'shield' },
       { label: 'GW Renewables', href: 'renewables.html', icon: 'leaf', isRenewables: true },
     ]},
     { label: 'Projects', href: 'projects.html', id: 'projects' },
@@ -218,6 +220,7 @@ function buildFooter() {
                 <li><a href="services.html#domestic">Domestic Heating &amp; Plumbing</a></li>
                 <li><a href="services.html#commercial">Commercial &amp; New Build</a></li>
                 <li><a href="services.html#social">Social Housing</a></li>
+                <li><a href="heat-cover.html">Heat-Cover Plans</a></li>
                 <li><a href="renewables.html">GW Renewables</a></li>
               </ul>
             </details>

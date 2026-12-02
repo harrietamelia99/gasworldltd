@@ -29,6 +29,10 @@
    "label": "Careers"
   },
   {
+   "id": "heat-cover",
+   "label": "Heat-Cover"
+  },
+  {
    "id": "contact",
    "label": "Contact"
   },
@@ -147,7 +151,7 @@
    "type": "text",
    "label": "Text",
    "section": "Professional plumbing and heating, no matter the project",
-   "default": "20,000+",
+   "default": "50,000+",
    "multiline": false
   },
   {
@@ -165,7 +169,7 @@
    "type": "text",
    "label": "Text",
    "section": "Professional plumbing and heating, no matter the project",
-   "default": "Offices Bristol & Exeter",
+   "default": "1,000+",
    "multiline": false
   },
   {
@@ -174,7 +178,7 @@
    "type": "text",
    "label": "Text",
    "section": "Professional plumbing and heating, no matter the project",
-   "default": "Gas Safe",
+   "default": "Heat Pumps Installed Yearly",
    "multiline": false
   },
   {
@@ -183,11 +187,20 @@
    "type": "text",
    "label": "Text",
    "section": "Professional plumbing and heating, no matter the project",
-   "default": "MCS · Oftec · ISO",
+   "default": "Gas Safe",
    "multiline": false
   },
   {
    "key": "index-17",
+   "page": "index",
+   "type": "text",
+   "label": "Text",
+   "section": "Professional plumbing and heating, no matter the project",
+   "default": "MCS · Oftec · ISO",
+   "multiline": false
+  },
+  {
+   "key": "index-18",
    "page": "index",
    "type": "text",
    "label": "Small label",
@@ -196,7 +209,7 @@
    "multiline": true
   },
   {
-   "key": "index-18",
+   "key": "index-19",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -205,7 +218,7 @@
    "multiline": false
   },
   {
-   "key": "index-19",
+   "key": "index-20",
    "page": "index",
    "type": "text",
    "label": "Intro text",
@@ -214,7 +227,7 @@
    "multiline": true
   },
   {
-   "key": "index-20",
+   "key": "index-21",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -223,7 +236,7 @@
    "multiline": false
   },
   {
-   "key": "index-21",
+   "key": "index-22",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -232,7 +245,7 @@
    "multiline": true
   },
   {
-   "key": "index-22",
+   "key": "index-23",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -241,7 +254,7 @@
    "multiline": false
   },
   {
-   "key": "index-23",
+   "key": "index-24",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -250,7 +263,7 @@
    "multiline": true
   },
   {
-   "key": "index-24",
+   "key": "index-25",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -259,7 +272,7 @@
    "multiline": false
   },
   {
-   "key": "index-25",
+   "key": "index-26",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -268,16 +281,16 @@
    "multiline": true
   },
   {
-   "key": "index-26",
+   "key": "index-27",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
    "section": "Switch to renewable energy & claim up to £7,500 in government grants",
-   "default": "Our MCS-certified team installs Air Source Heat Pumps and Solar PV across the South West. We handle the full process (from home survey to installation) and manage your Boiler Upgrade Scheme grant application from start to finish.",
+   "default": "Our MCS-certified team installs Air Source and Ground Source Heat Pumps across the South West. We handle the full process, from home survey to installation, and can help you access the government grants available.",
    "multiline": true
   },
   {
-   "key": "index-27",
+   "key": "index-28",
    "page": "index",
    "type": "text",
    "label": "Button / link text",
@@ -286,7 +299,7 @@
    "multiline": false
   },
   {
-   "key": "index-28",
+   "key": "index-29",
    "page": "index",
    "type": "text",
    "label": "Button / link text",
@@ -295,7 +308,7 @@
    "multiline": false
   },
   {
-   "key": "index-29",
+   "key": "index-30",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -304,7 +317,7 @@
    "alt": "Air source heat pump installation"
   },
   {
-   "key": "index-30",
+   "key": "index-31",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -313,7 +326,7 @@
    "alt": "GasWorld team of engineers"
   },
   {
-   "key": "index-31",
+   "key": "index-32",
    "page": "index",
    "type": "text",
    "label": "Small label",
@@ -322,7 +335,7 @@
    "multiline": true
   },
   {
-   "key": "index-32",
+   "key": "index-33",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -331,7 +344,7 @@
    "multiline": false
   },
   {
-   "key": "index-33",
+   "key": "index-34",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -340,7 +353,7 @@
    "multiline": true
   },
   {
-   "key": "index-34",
+   "key": "index-35",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -349,7 +362,7 @@
    "multiline": true
   },
   {
-   "key": "index-35",
+   "key": "index-36",
    "page": "index",
    "type": "text",
    "label": "Button / link text",
@@ -358,7 +371,7 @@
    "multiline": false
   },
   {
-   "key": "index-36",
+   "key": "index-37",
    "page": "index",
    "type": "image",
    "label": "Background photo",
@@ -367,7 +380,7 @@
    "alt": ""
   },
   {
-   "key": "index-37",
+   "key": "index-38",
    "page": "index",
    "type": "text",
    "label": "Small label",
@@ -376,7 +389,7 @@
    "multiline": true
   },
   {
-   "key": "index-38",
+   "key": "index-39",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -385,7 +398,7 @@
    "multiline": false
   },
   {
-   "key": "index-39",
+   "key": "index-40",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -394,7 +407,7 @@
    "multiline": true
   },
   {
-   "key": "index-40",
+   "key": "index-41",
    "page": "index",
    "type": "text",
    "label": "Button / link text",
@@ -403,7 +416,7 @@
    "multiline": false
   },
   {
-   "key": "index-41",
+   "key": "index-42",
    "page": "index",
    "type": "text",
    "label": "Small label",
@@ -412,7 +425,7 @@
    "multiline": true
   },
   {
-   "key": "index-42",
+   "key": "index-43",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -421,7 +434,7 @@
    "multiline": false
   },
   {
-   "key": "index-43",
+   "key": "index-44",
    "page": "index",
    "type": "text",
    "label": "Small label",
@@ -430,7 +443,7 @@
    "multiline": true
   },
   {
-   "key": "index-44",
+   "key": "index-45",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -439,7 +452,7 @@
    "multiline": false
   },
   {
-   "key": "index-45",
+   "key": "index-46",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -448,7 +461,7 @@
    "multiline": true
   },
   {
-   "key": "index-46",
+   "key": "index-47",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -457,7 +470,7 @@
    "multiline": false
   },
   {
-   "key": "index-47",
+   "key": "index-48",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -466,7 +479,7 @@
    "multiline": false
   },
   {
-   "key": "index-48",
+   "key": "index-49",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -475,7 +488,7 @@
    "multiline": true
   },
   {
-   "key": "index-49",
+   "key": "index-50",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -484,7 +497,7 @@
    "multiline": false
   },
   {
-   "key": "index-50",
+   "key": "index-51",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -493,7 +506,7 @@
    "multiline": false
   },
   {
-   "key": "index-51",
+   "key": "index-52",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -502,7 +515,7 @@
    "multiline": true
   },
   {
-   "key": "index-52",
+   "key": "index-53",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -511,7 +524,7 @@
    "multiline": false
   },
   {
-   "key": "index-53",
+   "key": "index-54",
    "page": "index",
    "type": "text",
    "label": "Text",
@@ -520,7 +533,7 @@
    "multiline": false
   },
   {
-   "key": "index-54",
+   "key": "index-55",
    "page": "index",
    "type": "text",
    "label": "Heading",
@@ -529,7 +542,7 @@
    "multiline": false
   },
   {
-   "key": "index-55",
+   "key": "index-56",
    "page": "index",
    "type": "text",
    "label": "Paragraph",
@@ -538,7 +551,7 @@
    "multiline": true
   },
   {
-   "key": "index-56",
+   "key": "index-57",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -547,7 +560,7 @@
    "alt": "Gas Safe Register"
   },
   {
-   "key": "index-57",
+   "key": "index-58",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -556,7 +569,7 @@
    "alt": "MCS certified"
   },
   {
-   "key": "index-58",
+   "key": "index-59",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -565,7 +578,7 @@
    "alt": "OFTEC registered"
   },
   {
-   "key": "index-59",
+   "key": "index-60",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -574,7 +587,7 @@
    "alt": "BS EN ISO 9001 registered"
   },
   {
-   "key": "index-60",
+   "key": "index-61",
    "page": "index",
    "type": "image",
    "label": "Photo",
@@ -660,7 +673,7 @@
    "type": "text",
    "label": "Text",
    "section": "A South West institution since 1981",
-   "default": "20,000+",
+   "default": "50,000+",
    "multiline": false
   },
   {
@@ -678,11 +691,29 @@
    "type": "text",
    "label": "Text",
    "section": "A South West institution since 1981",
-   "default": "Regional offices",
+   "default": "1,000+",
    "multiline": false
   },
   {
    "key": "about-12",
+   "page": "about",
+   "type": "text",
+   "label": "Text",
+   "section": "A South West institution since 1981",
+   "default": "Heat pumps installed yearly",
+   "multiline": false
+  },
+  {
+   "key": "about-13",
+   "page": "about",
+   "type": "text",
+   "label": "Text",
+   "section": "A South West institution since 1981",
+   "default": "Regional offices",
+   "multiline": false
+  },
+  {
+   "key": "about-14",
    "page": "about",
    "type": "image",
    "label": "Photo",
@@ -691,7 +722,7 @@
    "alt": "GasWorld Ltd Bristol head office"
   },
   {
-   "key": "about-13",
+   "key": "about-15",
    "page": "about",
    "type": "text",
    "label": "Small label",
@@ -700,7 +731,7 @@
    "multiline": true
   },
   {
-   "key": "about-14",
+   "key": "about-16",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -709,7 +740,7 @@
    "multiline": false
   },
   {
-   "key": "about-15",
+   "key": "about-17",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -718,30 +749,12 @@
    "multiline": false
   },
   {
-   "key": "about-16",
-   "page": "about",
-   "type": "text",
-   "label": "Paragraph",
-   "section": "Built on experience, quality, and reliability",
-   "default": "45 years of continuous operation. Over 20,000 boilers installed across the Westcountry. We've seen and solved it all.",
-   "multiline": true
-  },
-  {
-   "key": "about-17",
-   "page": "about",
-   "type": "text",
-   "label": "Heading",
-   "section": "Built on experience, quality, and reliability",
-   "default": "Quality",
-   "multiline": false
-  },
-  {
    "key": "about-18",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
    "section": "Built on experience, quality, and reliability",
-   "default": "Gas Safe registered and ISO 9001, 14001 & 45001 certified. Our ongoing training programme keeps standards exceptionally high.",
+   "default": "45 years of continuous operation. Over 50,000 boilers installed across the Westcountry. We've seen and solved it all.",
    "multiline": true
   },
   {
@@ -750,7 +763,7 @@
    "type": "text",
    "label": "Heading",
    "section": "Built on experience, quality, and reliability",
-   "default": "Reliability",
+   "default": "Quality",
    "multiline": false
   },
   {
@@ -759,11 +772,29 @@
    "type": "text",
    "label": "Paragraph",
    "section": "Built on experience, quality, and reliability",
-   "default": "Dedicated customer care team, warranty support, tenant liaison officers. We build long-term client relationships, some spanning decades.",
+   "default": "Gas Safe registered and ISO 9001, 14001 & 45001 certified. Our ongoing training programme keeps standards exceptionally high.",
    "multiline": true
   },
   {
    "key": "about-21",
+   "page": "about",
+   "type": "text",
+   "label": "Heading",
+   "section": "Built on experience, quality, and reliability",
+   "default": "Reliability",
+   "multiline": false
+  },
+  {
+   "key": "about-22",
+   "page": "about",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Built on experience, quality, and reliability",
+   "default": "Dedicated customer care team, warranty support, tenant liaison officers. We build long-term client relationships, some spanning decades.",
+   "multiline": true
+  },
+  {
+   "key": "about-23",
    "page": "about",
    "type": "text",
    "label": "Small label",
@@ -772,7 +803,7 @@
    "multiline": true
   },
   {
-   "key": "about-22",
+   "key": "about-24",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -781,7 +812,7 @@
    "multiline": false
   },
   {
-   "key": "about-23",
+   "key": "about-25",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -790,7 +821,7 @@
    "multiline": true
   },
   {
-   "key": "about-24",
+   "key": "about-26",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -799,7 +830,7 @@
    "multiline": false
   },
   {
-   "key": "about-25",
+   "key": "about-27",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -808,7 +839,7 @@
    "multiline": false
   },
   {
-   "key": "about-26",
+   "key": "about-28",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -817,7 +848,7 @@
    "multiline": true
   },
   {
-   "key": "about-27",
+   "key": "about-29",
    "page": "about",
    "type": "text",
    "label": "Small label",
@@ -826,7 +857,7 @@
    "multiline": true
   },
   {
-   "key": "about-28",
+   "key": "about-30",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -835,7 +866,7 @@
    "multiline": false
   },
   {
-   "key": "about-29",
+   "key": "about-31",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -844,7 +875,7 @@
    "multiline": false
   },
   {
-   "key": "about-30",
+   "key": "about-32",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -853,7 +884,7 @@
    "multiline": false
   },
   {
-   "key": "about-31",
+   "key": "about-33",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -862,7 +893,7 @@
    "multiline": true
   },
   {
-   "key": "about-32",
+   "key": "about-34",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -871,7 +902,7 @@
    "multiline": false
   },
   {
-   "key": "about-33",
+   "key": "about-35",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -880,7 +911,7 @@
    "multiline": false
   },
   {
-   "key": "about-34",
+   "key": "about-36",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -889,7 +920,7 @@
    "multiline": true
   },
   {
-   "key": "about-35",
+   "key": "about-37",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -898,7 +929,7 @@
    "multiline": false
   },
   {
-   "key": "about-36",
+   "key": "about-38",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -907,7 +938,7 @@
    "multiline": false
   },
   {
-   "key": "about-37",
+   "key": "about-39",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -916,7 +947,7 @@
    "multiline": true
   },
   {
-   "key": "about-38",
+   "key": "about-40",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -925,7 +956,7 @@
    "multiline": false
   },
   {
-   "key": "about-39",
+   "key": "about-41",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -934,7 +965,7 @@
    "multiline": false
   },
   {
-   "key": "about-40",
+   "key": "about-42",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -943,7 +974,7 @@
    "multiline": true
   },
   {
-   "key": "about-41",
+   "key": "about-43",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -952,7 +983,7 @@
    "multiline": false
   },
   {
-   "key": "about-42",
+   "key": "about-44",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -961,7 +992,7 @@
    "multiline": false
   },
   {
-   "key": "about-43",
+   "key": "about-45",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -970,7 +1001,7 @@
    "multiline": true
   },
   {
-   "key": "about-44",
+   "key": "about-46",
    "page": "about",
    "type": "text",
    "label": "Text",
@@ -979,7 +1010,7 @@
    "multiline": false
   },
   {
-   "key": "about-45",
+   "key": "about-47",
    "page": "about",
    "type": "text",
    "label": "Small heading",
@@ -988,7 +1019,7 @@
    "multiline": false
   },
   {
-   "key": "about-46",
+   "key": "about-48",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -997,7 +1028,7 @@
    "multiline": true
   },
   {
-   "key": "about-47",
+   "key": "about-49",
    "page": "about",
    "type": "text",
    "label": "Small label",
@@ -1006,7 +1037,7 @@
    "multiline": true
   },
   {
-   "key": "about-48",
+   "key": "about-50",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -1015,7 +1046,7 @@
    "multiline": false
   },
   {
-   "key": "about-49",
+   "key": "about-51",
    "page": "about",
    "type": "text",
    "label": "Heading",
@@ -1024,7 +1055,7 @@
    "multiline": false
   },
   {
-   "key": "about-50",
+   "key": "about-52",
    "page": "about",
    "type": "text",
    "label": "Paragraph",
@@ -1033,7 +1064,7 @@
    "multiline": true
   },
   {
-   "key": "about-51",
+   "key": "about-53",
    "page": "about",
    "type": "text",
    "label": "Button / link text",
@@ -1042,7 +1073,7 @@
    "multiline": false
   },
   {
-   "key": "about-52",
+   "key": "about-54",
    "page": "about",
    "type": "text",
    "label": "Button / link text",
@@ -1243,13 +1274,22 @@
    "key": "services-22",
    "page": "services",
    "type": "text",
+   "label": "Paragraph",
+   "section": "Social Housing",
+   "default": "Current installation partners of Bristol City Council & Alliance Homes",
+   "multiline": true
+  },
+  {
+   "key": "services-23",
+   "page": "services",
+   "type": "text",
    "label": "Small heading",
    "section": "Social Housing",
    "default": "Partners & notable projects",
    "multiline": false
   },
   {
-   "key": "services-23",
+   "key": "services-24",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1258,7 +1298,7 @@
    "multiline": true
   },
   {
-   "key": "services-24",
+   "key": "services-25",
    "page": "services",
    "type": "text",
    "label": "Button / link text",
@@ -1267,7 +1307,7 @@
    "multiline": false
   },
   {
-   "key": "services-25",
+   "key": "services-26",
    "page": "services",
    "type": "text",
    "label": "Heading",
@@ -1276,16 +1316,16 @@
    "multiline": false
   },
   {
-   "key": "services-26",
+   "key": "services-27",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
    "section": "Looking for renewable energy solutions?",
-   "default": "Our specialist GW Renewables arm offers MCS-certified Air Source Heat Pump installation with access to the Boiler Upgrade Scheme grant of up to £7,500.",
+   "default": "Our specialist GW Renewables arm offers MCS-certified air and ground source heat pump installation, with government grants of up to £7,500 available.",
    "multiline": true
   },
   {
-   "key": "services-27",
+   "key": "services-28",
    "page": "services",
    "type": "text",
    "label": "Button / link text",
@@ -1294,7 +1334,7 @@
    "multiline": false
   },
   {
-   "key": "services-28",
+   "key": "services-29",
    "page": "services",
    "type": "text",
    "label": "Small label",
@@ -1303,7 +1343,7 @@
    "multiline": true
   },
   {
-   "key": "services-29",
+   "key": "services-30",
    "page": "services",
    "type": "text",
    "label": "Heading",
@@ -1312,7 +1352,7 @@
    "multiline": false
   },
   {
-   "key": "services-30",
+   "key": "services-31",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1321,7 +1361,7 @@
    "multiline": true
   },
   {
-   "key": "services-31",
+   "key": "services-32",
    "page": "services",
    "type": "text",
    "label": "Small heading",
@@ -1330,7 +1370,7 @@
    "multiline": false
   },
   {
-   "key": "services-32",
+   "key": "services-33",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1339,7 +1379,7 @@
    "multiline": true
   },
   {
-   "key": "services-33",
+   "key": "services-34",
    "page": "services",
    "type": "text",
    "label": "Small heading",
@@ -1348,7 +1388,7 @@
    "multiline": false
   },
   {
-   "key": "services-34",
+   "key": "services-35",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1357,7 +1397,7 @@
    "multiline": true
   },
   {
-   "key": "services-35",
+   "key": "services-36",
    "page": "services",
    "type": "text",
    "label": "Small heading",
@@ -1366,7 +1406,7 @@
    "multiline": false
   },
   {
-   "key": "services-36",
+   "key": "services-37",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1375,7 +1415,7 @@
    "multiline": true
   },
   {
-   "key": "services-37",
+   "key": "services-38",
    "page": "services",
    "type": "text",
    "label": "Small heading",
@@ -1384,7 +1424,7 @@
    "multiline": false
   },
   {
-   "key": "services-38",
+   "key": "services-39",
    "page": "services",
    "type": "text",
    "label": "Paragraph",
@@ -1393,7 +1433,7 @@
    "multiline": true
   },
   {
-   "key": "services-39",
+   "key": "services-40",
    "page": "services",
    "type": "text",
    "label": "Small label",
@@ -1402,7 +1442,7 @@
    "multiline": true
   },
   {
-   "key": "services-40",
+   "key": "services-41",
    "page": "services",
    "type": "text",
    "label": "Heading",
@@ -1497,7 +1537,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "Up to £7,500 off your installation",
-   "default": "Available for qualifying Air Source Heat Pump installations in England & Wales. Subject to eligibility. Ask us at your free survey.",
+   "default": "Available for qualifying air and ground source heat pump installations in England & Wales. Subject to eligibility. Ask us at your free survey.",
    "multiline": true
   },
   {
@@ -1614,7 +1654,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "From enquiry to warm home",
-   "default": "We visit your property, assess compatibility, and design the right system specification at no cost.",
+   "default": "We visit your property at no cost to assess compatibility and talk you through the right system for your home.",
    "multiline": true
   },
   {
@@ -1632,7 +1672,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "From enquiry to warm home",
-   "default": "Clear, all-in quote with the £7,500 BUS grant already deducted. No surprises, no hidden extras.",
+   "default": "Clear, all-in quote with any grant funding already deducted. No surprises, no hidden extras.",
    "multiline": true
   },
   {
@@ -1650,7 +1690,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "From enquiry to warm home",
-   "default": "Most homes are completed in 2–4 days by our MCS-certified engineers with minimal disruption.",
+   "default": "Installed by our MCS-certified engineers with minimal disruption to your home.",
    "multiline": true
   },
   {
@@ -1704,7 +1744,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "The GW Renewables difference",
-   "default": "Fully certified under the Microgeneration Certification Scheme, mandatory for BUS grant eligibility.",
+   "default": "Fully certified under the Microgeneration Certification Scheme, mandatory for government grant eligibility.",
    "multiline": true
   },
   {
@@ -1713,7 +1753,7 @@
    "type": "text",
    "label": "Small heading",
    "section": "The GW Renewables difference",
-   "default": "Grant Handled for You",
+   "default": "Grant Support",
    "multiline": false
   },
   {
@@ -1722,7 +1762,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "The GW Renewables difference",
-   "default": "As MCS-certified installers we can support your BUS grant application. Grant funding is applied directly to your installation cost.",
+   "default": "As MCS-certified installers we can support your grant application, with funding applied directly to your installation cost.",
    "multiline": true
   },
   {
@@ -1731,7 +1771,7 @@
    "type": "text",
    "label": "Small heading",
    "section": "The GW Renewables difference",
-   "default": "Free Design Survey",
+   "default": "Free Home Survey",
    "multiline": false
   },
   {
@@ -1740,7 +1780,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "The GW Renewables difference",
-   "default": "Every installation starts with a thorough property survey to specify the right system for your home.",
+   "default": "Every installation starts with a free, thorough survey of your property to find the right type of system for your home.",
    "multiline": true
   },
   {
@@ -1830,7 +1870,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "Heat pump FAQs",
-   "default": "Installed costs typically range from £8,000 to £15,000 depending on property size and specification. With the £7,500 BUS grant deducted, your net investment is significantly lower. We provide fixed, transparent quotes after every survey.",
+   "default": "Installed costs typically range from £8,000 to £15,000 depending on property size and specification. With grant funding deducted, your net investment is significantly lower. We provide fixed, transparent quotes after every survey.",
    "multiline": true
   },
   {
@@ -1848,7 +1888,7 @@
    "type": "text",
    "label": "Paragraph",
    "section": "Heat pump FAQs",
-   "default": "The BUS is a UK government grant of £7,500 towards qualifying heat pump installations. As a BUS-approved installer, we apply on your behalf. The grant is simply deducted from your total cost. You don't need to fill in any forms yourself.",
+   "default": "Government grants of up to £7,500 are currently available towards qualifying heat pump installations. As MCS-certified installers, we'll check your eligibility at your free survey and support you with the application, and any grant is deducted from your total cost.",
    "multiline": true
   },
   {
@@ -2527,7 +2567,7 @@
    "multiline": true
   },
   {
-   "key": "careers-19",
+   "key": "careers-20",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2536,7 +2576,7 @@
    "multiline": false
   },
   {
-   "key": "careers-20",
+   "key": "careers-21",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2545,7 +2585,7 @@
    "multiline": true
   },
   {
-   "key": "careers-21",
+   "key": "careers-22",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2554,7 +2594,7 @@
    "multiline": false
   },
   {
-   "key": "careers-22",
+   "key": "careers-23",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2563,7 +2603,7 @@
    "multiline": true
   },
   {
-   "key": "careers-23",
+   "key": "careers-24",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2572,7 +2612,7 @@
    "multiline": false
   },
   {
-   "key": "careers-24",
+   "key": "careers-25",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2581,7 +2621,7 @@
    "multiline": true
   },
   {
-   "key": "careers-25",
+   "key": "careers-26",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2590,7 +2630,7 @@
    "multiline": false
   },
   {
-   "key": "careers-26",
+   "key": "careers-27",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2599,7 +2639,7 @@
    "multiline": true
   },
   {
-   "key": "careers-27",
+   "key": "careers-28",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2608,7 +2648,7 @@
    "multiline": false
   },
   {
-   "key": "careers-28",
+   "key": "careers-29",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2617,7 +2657,7 @@
    "multiline": true
   },
   {
-   "key": "careers-29",
+   "key": "careers-30",
    "page": "careers",
    "type": "text",
    "label": "Small heading",
@@ -2626,7 +2666,7 @@
    "multiline": false
   },
   {
-   "key": "careers-30",
+   "key": "careers-31",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
@@ -2635,7 +2675,7 @@
    "multiline": true
   },
   {
-   "key": "careers-31",
+   "key": "careers-32",
    "page": "careers",
    "type": "text",
    "label": "Small label",
@@ -2644,7 +2684,7 @@
    "multiline": true
   },
   {
-   "key": "careers-32",
+   "key": "careers-33",
    "page": "careers",
    "type": "text",
    "label": "Heading",
@@ -2653,7 +2693,7 @@
    "multiline": false
   },
   {
-   "key": "careers-33",
+   "key": "careers-34",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2662,7 +2702,7 @@
    "multiline": true
   },
   {
-   "key": "careers-34",
+   "key": "careers-35",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2671,7 +2711,7 @@
    "multiline": false
   },
   {
-   "key": "careers-35",
+   "key": "careers-36",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2680,7 +2720,7 @@
    "multiline": false
   },
   {
-   "key": "careers-36",
+   "key": "careers-37",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2689,7 +2729,7 @@
    "multiline": true
   },
   {
-   "key": "careers-37",
+   "key": "careers-38",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2698,7 +2738,7 @@
    "multiline": false
   },
   {
-   "key": "careers-38",
+   "key": "careers-39",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2707,7 +2747,7 @@
    "multiline": false
   },
   {
-   "key": "careers-39",
+   "key": "careers-40",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2716,7 +2756,7 @@
    "multiline": true
   },
   {
-   "key": "careers-40",
+   "key": "careers-41",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2725,7 +2765,7 @@
    "multiline": false
   },
   {
-   "key": "careers-41",
+   "key": "careers-42",
    "page": "careers",
    "type": "text",
    "label": "Quote",
@@ -2734,7 +2774,7 @@
    "multiline": false
   },
   {
-   "key": "careers-42",
+   "key": "careers-43",
    "page": "careers",
    "type": "text",
    "label": "Small label",
@@ -2743,7 +2783,7 @@
    "multiline": true
   },
   {
-   "key": "careers-43",
+   "key": "careers-44",
    "page": "careers",
    "type": "text",
    "label": "Heading",
@@ -2752,13 +2792,166 @@
    "multiline": false
   },
   {
-   "key": "careers-44",
+   "key": "careers-45",
    "page": "careers",
    "type": "text",
    "label": "Paragraph",
    "section": "Send us your details",
    "default": "Fill in the form below and upload your CV. We review every application and will be in touch within 5 working days.",
    "multiline": true
+  },
+  {
+   "key": "heat-cover-1",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Heat-Cover plans",
+   "default": "Heat-Cover plans",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-2",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Main heading",
+   "section": "Peace of mind for your boiler & heating",
+   "default": "Peace of mind for your boiler & heating",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-3",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Intro text",
+   "section": "Peace of mind for your boiler & heating",
+   "default": "A 12-month service, maintenance and repair plan for your boiler, central heating and plumbing, with simple monthly payments from £7.50.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-4",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Peace of mind for your boiler & heating",
+   "default": "Compare plans",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-5",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Peace of mind for your boiler & heating",
+   "default": "Call 0117 972 5340",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-6",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Peace of mind for your boiler & heating",
+   "default": "What is Heat-Cover?",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-7",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Protection against the unexpected",
+   "default": "Protection against the unexpected",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-8",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Protection against the unexpected",
+   "default": "Heat-Cover is designed for householders who want protection against problems that could occur with their boiler, central heating system or plumbing, all looked after by our own Gas Safe registered engineers.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-9",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Protection against the unexpected",
+   "default": "How it works",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-10",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Protection against the unexpected",
+   "default": "Who is eligible?",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-11",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Small label",
+   "section": "Protection against the unexpected",
+   "default": "Plan options",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-12",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Heading",
+   "section": "Choose the right level of cover",
+   "default": "Choose the right level of cover",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-13",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Choose the right level of cover",
+   "default": "All prices are monthly and include VAT.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-14",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Choose the right level of cover",
+   "default": "*Suitable for boilers under warranty.\n**Subject to call out charge if not covered by Heat-Cover plan.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-15",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Paragraph",
+   "section": "Choose the right level of cover",
+   "default": "Heat Pump Service plans are also available on request but are priced according to the products installed.",
+   "multiline": true
+  },
+  {
+   "key": "heat-cover-16",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Choose the right level of cover",
+   "default": "Ask about Heat-Cover",
+   "multiline": false
+  },
+  {
+   "key": "heat-cover-17",
+   "page": "heat-cover",
+   "type": "text",
+   "label": "Button / link text",
+   "section": "Choose the right level of cover",
+   "default": "Read the terms & conditions (PDF)",
+   "multiline": false
   },
   {
    "key": "contact-1",

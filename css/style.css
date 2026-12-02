@@ -941,7 +941,7 @@ main > section,
 .hero-home-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../img/gw-bathroom-plumber.jpg');
+  background-image: url('../img/gw-bathroom-plumber.jpg?v=2');
   background-size: cover;
   background-position: center center;
   z-index: 0;
